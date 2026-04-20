@@ -1,0 +1,33 @@
+# Core Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-dotenv==1.0.1
+pydantic==2.10.4
+
+# AI & APIs
+google-genai==1.14.0
+elevenlabs==1.50.0
+requests==2.32.3
+aiohttp==3.11.11
+aiofiles==24.1.0
+
+# Video Processing
+moviepy==2.1.2
+Pillow==10.4.0
+numpy==2.2.1
+
+# Subtitles
+pysrt==1.1.2
+
+# TTS - Free (Microsoft Edge neural voices)
+edge-tts>=7.0.0
+
+# Audio metadata
+mutagen==1.47.0
+
+# Audio processing
+pydub==0.25.1
+
+# Utilities
+python-multipart==0.0.20
+websockets==14.1

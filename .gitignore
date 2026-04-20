@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+output/
+temp/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+node_modules/
+output/
